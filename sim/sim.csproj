@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>PromptSim</AssemblyName>
+    <RootNamespace>PromptSim</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="..\src\PromptLogic.cs" Link="PromptLogic.cs" />
+    <Compile Include="..\src\RunDecision.cs" Link="RunDecision.cs" />
+    <Compile Include="..\src\SettingsRowLogic.cs" Link="SettingsRowLogic.cs" />
+    <Compile Include="..\src\CursorMotion.cs" Link="CursorMotion.cs" />
+    <Compile Include="..\src\ResultHeaderText.cs" Link="ResultHeaderText.cs" />
+    <Compile Include="..\src\ChartNote.cs" Link="ChartNote.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,84 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>InFalsusAutoPlay</AssemblyName>
+    <RootNamespace>InFalsusAutoPlay</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CS0618;CS8632</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <GameFolder Condition="'$(GameFolder)' == ''">$(MSBuildThisFileDirectory)..\gameFolder</GameFolder>
+    <BepInExDir>$(GameFolder)\BepInEx\core</BepInExDir>
+    <InteropDir>$(GameFolder)\BepInEx\interop</InteropDir>
+    <UnityLibDir>$(GameFolder)\BepInEx\unity-libs</UnityLibDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx.Core">
+      <HintPath>$(BepInExDir)\BepInEx.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx.Unity.IL2CPP">
+      <HintPath>$(BepInExDir)\BepInEx.Unity.IL2CPP.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(BepInExDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>$(BepInExDir)\Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Common">
+      <HintPath>$(BepInExDir)\Il2CppInterop.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>$(InteropDir)\Il2Cppmscorlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(InteropDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Game">
+      <HintPath>$(InteropDir)\Game.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Game.UI.Common">
+      <HintPath>$(InteropDir)\Game.UI.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Game.Input">
+      <HintPath>$(InteropDir)\Game.Input.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Game.Data">
+      <HintPath>$(InteropDir)\Game.Data.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FastText">
+      <HintPath>$(InteropDir)\FastText.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Str">
+      <HintPath>$(InteropDir)\Str.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Lowiro.LayerCanvas.Runtime">
+      <HintPath>$(InteropDir)\Lowiro.LayerCanvas.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
